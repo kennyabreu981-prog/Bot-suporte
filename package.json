@@ -1,0 +1,25 @@
+{
+  "name": "nova-era-7-ticket-bot",
+  "version": "1.0.0",
+  "description": "Bot de tickets Nova Era 7 (Discord.js v14)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node ."
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "ticket",
+    "nova-era-7"
+  ],
+  "author": "Nova Era 7",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
